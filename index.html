@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Youssef Alfawy" />
+    <meta
+      name="description"
+      content="Discover delicious recipes and find out what's for dinner with What's For Dinner."
+    />
+    <meta name="google" content="notranslate" />
+
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/png" />
+    <title>What's For Dinner</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./Css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./Css/main.css" />
+  </head>
+
+  <body id="top">
+    <header class="site-header">
+      <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+        <div class="container">
+          <a class="navbar-brand brand" href="#top">
+            <span class="brand-icon" aria-hidden="true">
+              <i class="fa-solid fa-utensils"></i>
+            </span>
+
+            <span class="brand-copy">
+              <span class="brand-title">What's For Dinner</span>
+              <span class="brand-subtitle">Your daily meal inspiration</span>
+            </span>
+          </a>
+
+          <button
+            class="mobile-menu-button"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#headerMenu"
+            aria-controls="headerMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="headerMenu">
+            <div class="header-actions" aria-label="Recipe tools">
+              <button
+                class="header-icon-button icon-control"
+                type="button"
+                aria-label="Saved recipes"
+                title="Saved recipes"
+                aria-disabled="true"
+                disabled
+              >
+                <i class="fa-solid fa-bookmark" aria-hidden="true"></i>
+              </button>
+
+              <button
+                class="header-icon-button icon-control"
+                type="button"
+                aria-label="Recently viewed recipes"
+                title="Recently viewed"
+                aria-disabled="true"
+                disabled
+              >
+                <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+              </button>
+
+              <button
+                class="header-icon-button icon-control"
+                type="button"
+                aria-label="Settings"
+                title="Settings"
+                aria-disabled="true"
+                disabled
+              >
+                <i class="fa-solid fa-gear" aria-hidden="true"></i>
+              </button>
+
+              <button
+                class="profile-button icon-control"
+                type="button"
+                aria-label="Profile"
+                title="Profile"
+                aria-disabled="true"
+                disabled
+              >
+                <img
+                  class="profile-image rounded-circle border border-2 border-warning"
+                  src="./images/avatar-3.jpg"
+                  alt="Profile"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="recipeDetails" class="page-shell details-section">
+        <div class="container">
+          <section class="recipe-card" aria-labelledby="recipeName">
+            <div class="row g-0 recipe-layout">
+              <div class="col-lg-5 recipe-image-column">
+                <div class="image-panel">
+                  <img
+                    id="recipeImage"
+                    class="recipe-image"
+                    src="./images/French Onion Soup.avif"
+                    alt="French Onion Soup with caramelized onions and melted cheese"
+                  />
+
+                  <div
+                    id="ratingBadge"
+                    class="rating-badge"
+                    aria-label="Recipe rating"
+                  >
+                    <i
+                      class="fa-solid fa-star text-warning"
+                      aria-hidden="true"
+                    ></i>
+                    <span id="ratingValue">4.7</span>
+                    <span id="ratingReviews">(267 reviews)</span>
+                  </div>
+
+                  <div
+                    class="recipe-facts"
+                    aria-label="Recipe time and servings"
+                  >
+                    <div class="recipe-fact">
+                      <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                      <div>
+                        <span>Prep Time</span>
+                        <strong id="prepTime">15 min</strong>
+                      </div>
+                    </div>
+
+                    <div class="recipe-fact">
+                      <i class="fa-solid fa-fire" aria-hidden="true"></i>
+                      <div>
+                        <span>Cook Time</span>
+                        <strong id="cookTime">60 min</strong>
+                      </div>
+                    </div>
+
+                    <div class="recipe-fact">
+                      <i class="fa-solid fa-users" aria-hidden="true"></i>
+                      <div>
+                        <span>Servings</span>
+                        <strong id="servings">4 people</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-7 recipe-details-column">
+                <div class="recipe-content recipe-details-scroll">
+                  <div class="recipe-topline">
+                    <div class="recipe-heading">
+                      <div class="recipe-summary">
+                        <div class="badge-group">
+                          <span
+                            id="difficultyBadge"
+                            class="recipe-badge difficulty-badge"
+                          >
+                            Intermediate
+                          </span>
+
+                          <span
+                            id="cuisineBadge"
+                            class="recipe-badge cuisine-badge"
+                          >
+                            Mediterranean
+                          </span>
+                        </div>
+
+                        <h2 id="recipeName" class="recipe-title">
+                          French Onion Soup
+                        </h2>
+                      </div>
+
+                      <p id="recipeDescription" class="recipe-description">
+                        Rich beef broth with caramelized onions and melted
+                        cheese
+                      </p>
+                    </div>
+
+                    <div class="recipe-actions">
+                      <button
+                        id="bookmarkButton"
+                        class="action-button icon-control"
+                        type="button"
+                        aria-label="Save this recipe"
+                        aria-pressed="false"
+                        title="Save recipe"
+                        aria-disabled="true"
+                        disabled
+                      >
+                        <i
+                          id="bookmarkIcon"
+                          class="fa-solid fa-bookmark"
+                          aria-hidden="true"
+                        ></i>
+                      </button>
+
+                      <button
+                        id="shareButton"
+                        class="action-button icon-control"
+                        type="button"
+                        aria-label="Share this recipe"
+                        title="Share recipe"
+                        aria-disabled="true"
+                        disabled
+                      >
+                        <i
+                          class="fa-solid fa-share-nodes"
+                          aria-hidden="true"
+                        ></i>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div
+                    id="warningBox"
+                    class="alert preparation-warning d-flex align-items-start gap-3"
+                    role="alert"
+                  >
+                    <i
+                      class="fa-solid fa-triangle-exclamation"
+                      aria-hidden="true"
+                    ></i>
+
+                    <div>
+                      <strong>Extended Preparation Time</strong>
+                      <p>
+                        This recipe requires more than 45 minutes to prepare.
+                        Plan accordingly!
+                      </p>
+                    </div>
+                  </div>
+
+                  <ul
+                    id="recipeTabs"
+                    class="nav nav-tabs recipe-tabs"
+                    role="tablist"
+                  >
+                    <li class="nav-item" role="presentation">
+                      <button
+                        id="ingredientsTab"
+                        class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#ingredientsPanel"
+                        type="button"
+                        role="tab"
+                        aria-controls="ingredientsPanel"
+                        aria-selected="false"
+                      >
+                        <i
+                          class="fa-solid fa-list-check"
+                          aria-hidden="true"
+                        ></i>
+                        Ingredients
+                      </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                      <button
+                        id="instructionsTab"
+                        class="nav-link active"
+                        data-bs-toggle="tab"
+                        data-bs-target="#instructionsPanel"
+                        type="button"
+                        role="tab"
+                        aria-controls="instructionsPanel"
+                        aria-selected="true"
+                      >
+                        <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                        Instructions
+                      </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                      <button
+                        id="nutritionTab"
+                        class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#nutritionPanel"
+                        type="button"
+                        role="tab"
+                        aria-controls="nutritionPanel"
+                        aria-selected="false"
+                      >
+                        <i class="fa-solid fa-chart-pie" aria-hidden="true"></i>
+                        Nutrition
+                      </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                      <button
+                        id="tipsTab"
+                        class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tipsPanel"
+                        type="button"
+                        role="tab"
+                        aria-controls="tipsPanel"
+                        aria-selected="false"
+                      >
+                        <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+                        Chef's Tips
+                      </button>
+                    </li>
+                  </ul>
+
+                  <div class="tab-content recipe-tab-content">
+                    <div
+                      id="ingredientsPanel"
+                      class="tab-pane fade"
+                      role="tabpanel"
+                      aria-labelledby="ingredientsTab"
+                      tabindex="0"
+                    >
+                      <div
+                        id="ingredientsContent"
+                        class="ingredients-list"
+                      ></div>
+                    </div>
+
+                    <div
+                      id="instructionsPanel"
+                      class="tab-pane fade show active"
+                      role="tabpanel"
+                      aria-labelledby="instructionsTab"
+                      tabindex="0"
+                    >
+                      <div
+                        id="instructionsContent"
+                        class="instructions-scroll"
+                      ></div>
+                    </div>
+
+                    <div
+                      id="nutritionPanel"
+                      class="tab-pane fade"
+                      role="tabpanel"
+                      aria-labelledby="nutritionTab"
+                      tabindex="0"
+                    >
+                      <div
+                        id="nutritionContent"
+                        class="row g-2 nutrition-grid"
+                      ></div>
+                    </div>
+
+                    <div
+                      id="tipsPanel"
+                      class="tab-pane fade"
+                      role="tabpanel"
+                      aria-labelledby="tipsTab"
+                      tabindex="0"
+                    >
+                      <div id="tipsContent" class="tips-list"></div>
+                    </div>
+                  </div>
+
+                  <div class="recipe-footer">
+                    <button
+                      id="randomRecipeButton"
+                      class="btn random-button"
+                      type="button"
+                    >
+                      <i
+                        class="fa-solid fa-arrows-rotate"
+                        aria-hidden="true"
+                      ></i>
+                      Try Another Recipe
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <div
+      class="offcanvas offcanvas-end"
+      id="recipeLibrary"
+      tabindex="-1"
+      aria-labelledby="recipeLibraryTitle"
+    >
+      <div class="offcanvas-header">
+        <div>
+          <p class="section-kicker">Your collection</p>
+          <h2 id="recipeLibraryTitle" class="offcanvas-title">Saved Recipes</h2>
+        </div>
+
+        <button
+          type="button"
+          class="offcanvas-close icon-control"
+          aria-label="Close"
+          aria-disabled="true"
+          disabled
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="offcanvas-body">
+        <div class="recipe-tools d-flex flex-column gap-3">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+
+            <input
+              id="recipeSearch"
+              class="form-control"
+              type="search"
+              placeholder="Search recipes..."
+              aria-label="Search recipes"
+            />
+          </div>
+
+          <div class="filter-box">
+            <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+
+            <select
+              id="categoryFilter"
+              class="form-select"
+              aria-label="Filter recipes by category"
+            >
+              <option value="All">All Recipes</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="recipeCount" class="results-count">Showing 0 recipes</p>
+
+        <div id="recipeGrid" class="row g-3 library-grid"></div>
+
+        <div id="emptyState" class="empty-state d-none">
+          <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+          <h3>No recipes found</h3>
+          <p>Save a recipe or choose a different category.</p>
+
+          <button
+            id="clearFiltersButton"
+            class="secondary-button"
+            type="button"
+          >
+            Clear Filters
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="offcanvas offcanvas-end"
+      id="historyPanel"
+      tabindex="-1"
+      aria-labelledby="historyTitle"
+    >
+      <div class="offcanvas-header">
+        <div>
+          <p class="section-kicker">Pick up where you left off</p>
+          <h2 id="historyTitle" class="offcanvas-title">Recently Viewed</h2>
+        </div>
+
+        <button
+          type="button"
+          class="offcanvas-close icon-control"
+          aria-label="Close"
+          aria-disabled="true"
+          disabled
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="offcanvas-body">
+        <div id="historyList" class="history-list"></div>
+
+        <div id="historyEmpty" class="empty-state">
+          <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+          <h3>No recent recipes yet</h3>
+          <p>Recipes you open will appear here.</p>
+        </div>
+
+        <button
+          id="clearHistoryButton"
+          class="secondary-button mt-3"
+          type="button"
+        >
+          <i class="fa-solid fa-trash" aria-hidden="true"></i>
+          Clear History
+        </button>
+      </div>
+    </div>
+
+    <div
+      class="offcanvas offcanvas-end"
+      id="settingsPanel"
+      tabindex="-1"
+      aria-labelledby="settingsTitle"
+    >
+      <div class="offcanvas-header">
+        <div>
+          <p class="section-kicker">Make it yours</p>
+          <h2 id="settingsTitle" class="offcanvas-title">Settings</h2>
+        </div>
+
+        <button
+          type="button"
+          class="offcanvas-close icon-control"
+          aria-label="Close"
+          aria-disabled="true"
+          disabled
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="offcanvas-body">
+        <div class="settings-profile d-flex align-items-center gap-3">
+          <img
+            class="profile-image settings-profile-image"
+            src="./images/you.jpeg"
+            alt="Profile"
+          />
+
+          <div>
+            <strong>Your recipe space</strong>
+            <p>Preferences are saved in this browser.</p>
+          </div>
+        </div>
+
+        <div class="form-check form-switch setting-row">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            role="switch"
+            id="warningSetting"
+            checked
+          />
+
+          <label class="form-check-label" for="warningSetting">
+            Show preparation-time warnings
+          </label>
+        </div>
+
+        <div class="form-check form-switch setting-row">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            role="switch"
+            id="historySetting"
+            checked
+          />
+
+          <label class="form-check-label" for="historySetting">
+            Remember recently viewed recipes
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="toast"
+      class="toast-message"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+    <script src="./java-script/bootstrap.bundle.min.js"></script>
+    <script src="./java-script/script.js"></script>
+  </body>
+</html>
